@@ -1,11 +1,17 @@
 <?php
+
+// start session
+if (session_status() == PHP_SESSION_NONE) { 
+    session_start(); 
+}
+
 // Site timezone
 $conf['site_timezone'] = 'AFRICA/NAIROBI';
 
 // Site information
-$conf['site_name'] = 'ICS Academy';
-$conf['site_url'] = 'http://localhost/fol/';
-$conf['site_email'] = 'info@icsacademy.com';
+$conf['site_name'] = 'TrialWeb';
+$conf['site_url'] = 'http://localhost:8080/';
+$conf['site_email'] = 'info@trialweb.com';
 
 // Site language
 $conf['site_lang'] = 'en';
@@ -20,7 +26,14 @@ $conf['DB_NAME'] = 'fol';
 // Email configuration
 $conf['mail_type'] = 'smtp'; // mail or smtp
 $conf['smtp_host'] = 'smtp.gmail.com'; // SMTP Host Address
-$conf['smtp_user'] = 'bbitalex@gmail.com'; // SMTP Username
-$conf['smtp_pass'] = ''; // SMTP Password
+$conf['smtp_user'] = 'munene.caleb@strathmore.edu'; // SMTP Username
+$conf['smtp_pass'] = 'rtay efda jyoy tzmk'; // SMTP Password
 $conf['smtp_port'] = 465; // SMTP Port - 587 for tls, 465 for ssl
 $conf['smtp_secure'] = 'ssl'; // Encryption - ssl or tls
+
+
+// Valid domain
+$conf['valid_domain'] = ['gmail.com', 'trialweb.com', 'yahoo.com', 'outlook.com', 'strathmore.edu'];
+
+// Valid password length
+$conf['valid_password_length'] = 8;
